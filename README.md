@@ -1,1 +1,1 @@
-# Tiny-Link
+Run: npm install && npm run dev
